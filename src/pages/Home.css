@@ -1,0 +1,72 @@
+/* Home page - Netflix-style layout */
+
+.home {
+  min-height: 100vh;
+  background: var(--netflix-black);
+}
+
+.home-main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.home-section {
+  min-height: 40vh;
+}
+
+.home-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 3rem;
+  color: var(--netflix-light-gray);
+}
+
+.home-message {
+  text-align: center;
+  color: var(--netflix-light-gray);
+  font-size: 1.1rem;
+  padding: 3rem 1rem;
+}
+
+.home-hero {
+  font-size: 1.25rem;
+  color: #888;
+}
+
+.home-error {
+  color: #ff6b6b;
+}
+
+/* Horizontal card grid - Netflix style */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1.25rem;
+}
+
+@media (min-width: 600px) {
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+.modal-error-content {
+  padding: 2rem;
+  text-align: center;
+  max-width: 360px;
+}
+
+.modal-error-content .auth-button {
+  margin-top: 1rem;
+}

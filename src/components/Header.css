@@ -1,0 +1,107 @@
+/* Netflix-style header */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, transparent 100%);
+  padding: 1rem 2rem;
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.header-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.75rem;
+  letter-spacing: 0.1em;
+  color: var(--netflix-red);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem 0;
+  transition: opacity 0.2s;
+}
+
+.header-logo:hover {
+  opacity: 0.9;
+}
+
+.header-search {
+  flex: 1;
+  min-width: 200px;
+  max-width: 400px;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.header-search-input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  color: var(--netflix-white);
+  background: var(--netflix-gray);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  outline: none;
+}
+
+.header-search-input::placeholder {
+  color: var(--netflix-light-gray);
+}
+
+.header-search-input:focus {
+  border-color: var(--netflix-light-gray);
+}
+
+.header-search-btn {
+  padding: 0.6rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--netflix-white);
+  background: var(--netflix-red);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.header-search-btn:hover {
+  background: var(--netflix-red-hover);
+}
+
+.header-logout {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--netflix-white);
+  background: var(--netflix-gray);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.header-logout:hover {
+  background: #404040;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 1rem;
+  }
+  .header-search {
+    order: 3;
+    max-width: none;
+    width: 100%;
+  }
+  .header-content {
+    gap: 1rem;
+  }
+}

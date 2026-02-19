@@ -1,0 +1,130 @@
+/* Movie details modal */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--netflix-dark);
+  border-radius: 8px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6);
+  animation: slideUp 0.25s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--netflix-white);
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.modal-close:hover {
+  background: var(--netflix-gray);
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.modal-poster-wrap {
+  width: 100%;
+  max-width: 240px;
+  margin: 0 auto;
+  border-radius: 6px;
+  overflow: hidden;
+  aspect-ratio: 2/3;
+  background: var(--netflix-gray);
+}
+
+.modal-poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.modal-details {
+  flex: 1;
+}
+
+.modal-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  color: var(--netflix-white);
+}
+
+.modal-meta {
+  font-size: 0.95rem;
+  color: var(--netflix-light-gray);
+  margin: 0 0 0.5rem 0;
+}
+
+.modal-meta strong {
+  color: var(--netflix-white);
+  margin-right: 0.35rem;
+}
+
+.modal-plot {
+  margin-top: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+@media (min-width: 640px) {
+  .modal-body {
+    flex-direction: row;
+    padding: 2rem;
+  }
+  .modal-poster-wrap {
+    margin: 0;
+    flex-shrink: 0;
+  }
+}
